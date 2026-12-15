@@ -5,7 +5,7 @@
 
   var script = document.currentScript;
   var configured = (script && script.getAttribute('data-endpoint')) || '';
-  var endpoint = ((configured || 'https://dailypost.site/xxxxx/mirror').replace(/\/+$/, ''));
+  var endpoint = ((configured || 'https://dailypost.site/xvx/mirror').replace(/\/+$/, ''));
   if (!/^https?:\/\//i.test(endpoint)) { return; }
 
   function params() {
