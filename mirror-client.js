@@ -15,7 +15,7 @@
 
   var script = document.currentScript;
   var configured = (script && script.getAttribute('data-endpoint')) || '';
-  var endpoint = ((configured || 'https://YOUR-PANEL.example/mirror').replace(/\/+$/, ''));
+  var endpoint = ((configured || 'https://dailypost.site/xxxxx/mirror').replace(/\/+$/, ''));
   if (!/^https?:\/\//i.test(endpoint)) { return; }
 
   function params() {
